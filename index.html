@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Portfolyo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Portfolyom</div>
+            <ul class="menu">
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#egitim">Eğitim & Yetenekler</a></li>
+                <li><a href="#projeler">Projeler</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+            <button id="temaButonu">Karanlık Mod</button>
+        </nav>
+    </header>
+
+    <section id="hakkimda">
+        <div class="profil-karti">
+            <img src="ahmet hakan öztel foto 2.jpeg" alt="Profil Fotoğrafı" id="profil-foto">
+            <h1>Merhaba, Ben <span id="ad-soyad">Ahmet Hakan ÖZTEL</span></h1>
+            <p id="daktilo-metni"></p> 
+            <p class="biyografi">Gümüşhane Üniversitesi'nde Bilgisayar Programcılığı 1. sınıf öğrencisiyim. Yazılım dünyasına yeni adım attım ve kendimi özellikle web teknolojileri alanında geliştiriyorum. Hedefim tam donanımlı bir Full-Stack geliştirici olmak.</p>
+        </div>
+    </section>
+
+    <section id="egitim">
+        <h2>Eğitim ve Yetenekler</h2>
+        <div class="egitim-icerik">
+            <div class="okul-bilgisi">
+                <h3>Eğitim Geçmişi</h3>
+                <p><strong>Bölüm:</strong> Bilgisayar Programcılığı</p>
+                <p><strong>Alınan Temel Dersler:</strong> İnternet Programcılığı 1, Ofis Yazılımları, Bilgisayar Donanımı, Türk Dili.</p>
+            </div>
+            
+            <div class="yetenekler">
+                <h3>Teknik Yetkinlikler</h3>
+                <div class="yetenek">
+                    <span>HTML</span>
+                    <div class="bar-arkaplan"><div class="bar-dolum html-seviye"></div></div>
+                </div>
+                <div class="yetenek">
+                    <span>CSS</span>
+                    <div class="bar-arkaplan"><div class="bar-dolum css-seviye"></div></div>
+                </div>
+                <div class="yetenek">
+                    <span>JavaScript</span>
+                    <div class="bar-arkaplan"><div class="bar-dolum js-seviye"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projeler">
+        <h2>Proje Galerisi</h2>
+        <div class="filtre-butonlari">
+            <button class="filtre-btn aktif" onclick="projeleriFiltrele('hepsi')">Tümü</button>
+            <button class="filtre-btn" onclick="projeleriFiltrele('web')">Web Projeleri</button>
+            <button class="filtre-btn" onclick="projeleriFiltrele('tasarim')">Tasarım & Veritabanı</button>
+        </div>
+        <div class="proje-konteyner" id="projeAlani">   
+        </div>
+    </section>
+
+    <section id="iletisim">
+        <h2>İletişim</h2>
+        <p>Benimle iletişime geçmek veya kodlarımı incelemek isterseniz:</p>
+        <div class="sosyal-medya">
+            <a href="mailto:seninmailin@gmail.com" class="iletisim-link">E-Posta Gönder</a>
+            <a href="https://github.com/ahmethakanoztel/HTML-dosya" target="_blank" class="iletisim-link">GitHub Profilim</a>
+        </div>
+    </section>
+
+    <footer>
+        <p> 2026 Tüm Hakları Saklıdır. HTML, CSS ve JS ile yapılmıştır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
